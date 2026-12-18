@@ -1,0 +1,31 @@
+{
+  "hooks": {
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "bash": "bash \"${HOOKS_DIR}/secret-guard.sh\"",
+        "cwd": ".",
+        "timeoutSec": 10,
+        "powershell": "pwsh -NoProfile -File \"$env:HOOKS_DIR\\secret-guard.ps1\""
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "bash \"${HOOKS_DIR}/bouncer.sh\"",
+        "cwd": ".",
+        "timeoutSec": 10,
+        "powershell": "pwsh -NoProfile -File \"$env:HOOKS_DIR\\bouncer.ps1\""
+      }
+    ],
+    "agentStop": [
+      {
+        "type": "command",
+        "bash": "bash \"${HOOKS_DIR}/tests-on-stop.sh\"",
+        "cwd": ".",
+        "timeoutSec": 600,
+        "powershell": "pwsh -NoProfile -File \"$env:HOOKS_DIR\\tests-on-stop.ps1\""
+      }
+    ]
+  }
+}

@@ -1,0 +1,938 @@
+[
+ {
+  "title": "Explain the event loop in JavaScript",
+  "role": "javascript-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "Explain how the JavaScript event loop works, including the call stack, task queue, and microtask queue.",
+  "criteria": [
+   "Describes call stack, macrotask and microtask queues",
+   "Mentions rendering/paint relationship",
+   "Gives a practical ordering example"
+  ]
+ },
+ {
+  "title": "What are closures and where have you used them?",
+  "role": "javascript-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "What is a closure in JavaScript? Describe a practical situation where you have used one.",
+  "criteria": [
+   "Defines closure correctly (function + lexical scope)",
+   "Gives a real use case such as data privacy or counters",
+   "Mentions common pitfalls like loops with var"
+  ]
+ },
+ {
+  "title": "Explain var, let and const",
+  "role": "javascript-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "Explain the differences between var, let and const, including scoping and hoisting behaviour.",
+  "criteria": [
+   "Covers block vs function scope",
+   "Explains hoisting and temporal dead zone",
+   "States when to prefer each"
+  ]
+ },
+ {
+  "title": "What is the difference between == and ===?",
+  "role": "javascript-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "What is the difference between the == and === operators? When might loose equality be acceptable?",
+  "criteria": [
+   "Explains type coercion",
+   "Gives examples with surprising results",
+   "States a preference with reasoning"
+  ]
+ },
+ {
+  "title": "Explain promises and async/await",
+  "role": "javascript-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Explain how Promises work and how async/await relates to them. How do you handle errors in async code?",
+  "criteria": [
+   "Describes promise states and chaining",
+   "Explains async/await as syntactic sugar",
+   "Covers error handling with try/catch and Promise.all for concurrency"
+  ]
+ },
+ {
+  "title": "What is the difference between shallow and deep copy?",
+  "role": "javascript-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "What is the difference between shallow and deep copies in JavaScript? How would you create a deep copy, and what are the limitations of each approach?",
+  "criteria": [
+   "Distinguishes reference vs value copying",
+   "Mentions spread/Object.assign vs structuredClone/JSON round-trip",
+   "Notes limitations like functions, cycles, and Date/Map objects"
+  ]
+ },
+ {
+  "title": "Explain prototypal inheritance",
+  "role": "javascript-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "Explain prototypal inheritance in JavaScript. How does it differ from classical inheritance, and how do ES6 classes relate to prototypes?",
+  "criteria": [
+   "Describes the prototype chain",
+   "Explains classes as syntactic sugar",
+   "Discusses practical implications like method sharing and memory"
+  ]
+ },
+ {
+  "title": "How does memory management and garbage collection work in JS?",
+  "role": "javascript-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "How does garbage collection work in JavaScript? Describe common memory leaks you have seen and how you would diagnose them.",
+  "criteria": [
+   "Mentions mark-and-sweep and reachability",
+   "Gives concrete leak examples (detached DOM, closures, timers)",
+   "Describes diagnosis with DevTools memory snapshots"
+  ]
+ },
+ {
+  "title": "Explain the virtual DOM and reconciliation",
+  "role": "react-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "What is the virtual DOM and how does React use it to update the UI?",
+  "criteria": [
+   "Explains virtual DOM as an in-memory representation",
+   "Describes diffing/reconciliation at a high level",
+   "Corrects the misconception that it is always faster than direct DOM updates"
+  ]
+ },
+ {
+  "title": "What are React hooks and what rules apply?",
+  "role": "react-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "What are React hooks? List the core hooks you use and explain the rules governing hook usage.",
+  "criteria": [
+   "Names useState, useEffect and explains their purpose",
+   "States the rules of hooks (top level, same order)",
+   "Explains why conditional hooks break reconciliation"
+  ]
+ },
+ {
+  "title": "Explain useEffect and its dependency array",
+  "role": "react-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "Explain what useEffect does, when the dependency array matters, and how you clean up side effects.",
+  "criteria": [
+   "Describes effect timing after render",
+   "Explains dependency array behaviour including empty array",
+   "Shows cleanup for subscriptions/timers"
+  ]
+ },
+ {
+  "title": "What is the difference between state and props?",
+  "role": "react-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "What is the difference between state and props in React? Give an example of when to use each.",
+  "criteria": [
+   "Props are passed in and immutable; state is managed internally",
+   "Gives a concrete example",
+   "Mentions lifting state up when siblings share data"
+  ]
+ },
+ {
+  "title": "Explain useMemo and useCallback",
+  "role": "react-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Explain the difference between useMemo and useCallback. When should you reach for them, and when is it premature optimisation?",
+  "criteria": [
+   "useMemo memoises values, useCallback memoises functions",
+   "Explains dependency arrays and stale closure risks",
+   "Discusses when memoisation is unnecessary overhead"
+  ]
+ },
+ {
+  "title": "How do you optimise React performance?",
+  "role": "react-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Describe how you would diagnose and optimise a slow React application. Include specific techniques you have used.",
+  "criteria": [
+   "Mentions profiling with React DevTools/Profiler",
+   "Covers code splitting, memoisation, list virtualisation",
+   "Distinguishes measured optimisation from guesswork"
+  ]
+ },
+ {
+  "title": "Explain context and when not to use it",
+  "role": "react-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "How does React Context work? What are its limitations, and when would you choose a state management library instead?",
+  "criteria": [
+   "Describes provider/consumer and re-render behaviour",
+   "Identifies the re-render broadcast problem",
+   "Gives criteria for choosing Context vs Redux/Zustand"
+  ]
+ },
+ {
+  "title": "How do you prevent unnecessary re-renders?",
+  "role": "react-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "What causes unnecessary re-renders in React and what techniques do you use to prevent them?",
+  "criteria": [
+   "Explains render triggers (state/prop/context changes)",
+   "Covers memo, useMemo, useCallback, stable keys and children",
+   "Mentions component composition patterns"
+  ]
+ },
+ {
+  "title": "Explain React Server Components and the rendering model",
+  "role": "react-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "Explain React Server Components and how they differ from traditional client-side rendering. What are the trade-offs?",
+  "criteria": [
+   "Describes server vs client component boundaries",
+   "Explains benefits (bundle size, data access) and limitations (interactivity)",
+   "Mentions hydration and streaming concepts"
+  ]
+ },
+ {
+  "title": "How would you architect a large React application?",
+  "role": "react-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "How would you structure a large-scale React application? Discuss folder structure, state management, code sharing, and testing strategy.",
+  "criteria": [
+   "Proposes a coherent structure (feature-based or layered)",
+   "Chooses state management with justification",
+   "Covers testing strategy and code-sharing conventions"
+  ]
+ },
+ {
+  "title": "What is the difference between CSR and SSR?",
+  "role": "frontend-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "What is the difference between client-side rendering and server-side rendering? When does each make sense?",
+  "criteria": [
+   "Defines both rendering models",
+   "Discusses SEO and initial load implications",
+   "Gives use-case guidance"
+  ]
+ },
+ {
+  "title": "Explain semantic HTML and why it matters",
+  "role": "frontend-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "What is semantic HTML? Name elements you would use instead of divs and explain why semantics matter.",
+  "criteria": [
+   "Names semantic elements (header, nav, main, article, button)",
+   "Explains SEO and accessibility benefits",
+   "Distinguishes structure from styling"
+  ]
+ },
+ {
+  "title": "How do you make a web page accessible?",
+  "role": "frontend-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Describe how you make a web application accessible. Cover keyboard navigation, ARIA, and testing.",
+  "criteria": [
+   "Covers keyboard operability and focus management",
+   "Explains ARIA as a last resort with correct usage",
+   "Mentions testing with screen readers or automated tools"
+  ]
+ },
+ {
+  "title": "Explain CSS specificity",
+  "role": "frontend-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "Explain CSS specificity. How is it calculated and how do you debug conflicting styles?",
+  "criteria": [
+   "Explains the specificity calculation (ids, classes, elements)",
+   "Gives an example where specificity causes surprise",
+   "Mentions debugging via DevTools computed styles"
+  ]
+ },
+ {
+  "title": "How would you design a responsive layout?",
+  "role": "frontend-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Describe your approach to building responsive layouts. Discuss flexbox vs grid, breakpoints, and mobile-first design.",
+  "criteria": [
+   "Chooses flex/grid appropriately",
+   "Explains mobile-first reasoning",
+   "Mentions fluid units, container queries, or testing across viewports"
+  ]
+ },
+ {
+  "title": "Explain the critical rendering path",
+  "role": "frontend-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "What is the critical rendering path? How do you optimise above-the-fold performance?",
+  "criteria": [
+   "Describes DOM/CSSOM/render tree/paint steps",
+   "Covers blocking resources and render-blocking CSS/JS",
+   "Mentions preload, defer, and font strategies"
+  ]
+ },
+ {
+  "title": "How do you handle design systems and component libraries?",
+  "role": "frontend-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "How have you built or maintained a design system? Discuss component APIs, theming, versioning, and adoption across teams.",
+  "criteria": [
+   "Describes component API design and tokens",
+   "Covers theming and versioning strategy",
+   "Discusses adoption, documentation, and governance"
+  ]
+ },
+ {
+  "title": "Explain REST API design principles",
+  "role": "frontend-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "What are the key principles of RESTful API design? How do you handle versioning and error responses?",
+  "criteria": [
+   "Covers resources, verbs, and status codes",
+   "Discusses versioning strategies",
+   "Describes consistent error response shapes"
+  ]
+ },
+ {
+  "title": "REST vs GraphQL: when would you choose each?",
+  "role": "frontend-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "Compare REST and GraphQL. In what situations would you choose one over the other for a product you are building?",
+  "criteria": [
+   "Compares data fetching models (over/under-fetching)",
+   "Discusses caching, tooling, and complexity trade-offs",
+   "Gives a reasoned recommendation with context"
+  ]
+ },
+ {
+  "title": "Explain TypeScript generics with a practical example",
+  "role": "typescript-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "What are generics in TypeScript? Give a practical example of where you have used them.",
+  "criteria": [
+   "Explains type parameters and inference",
+   "Gives a real example (API response, reusable utility)",
+   "Shows constraints or defaults if applicable"
+  ]
+ },
+ {
+  "title": "What is the difference between interface and type?",
+  "role": "typescript-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "What is the difference between interface and type in TypeScript? When would you use one over the other?",
+  "criteria": [
+   "Covers declaration merging and extension vs unions/intersections",
+   "States practical preference",
+   "Mentions that they are largely interchangeable"
+  ]
+ },
+ {
+  "title": "Explain utility types",
+  "role": "typescript-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Explain Partial, Pick, Omit, and Record. Give an example of combining them in real code.",
+  "criteria": [
+   "Defines each utility type correctly",
+   "Shows a combined real-world usage",
+   "Explains how they reduce duplication"
+  ]
+ },
+ {
+  "title": "How do you type API responses in TypeScript?",
+  "role": "typescript-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "How do you keep TypeScript types in sync with backend API responses? Discuss code generation, validation, and inference.",
+  "criteria": [
+   "Mentions generating types from OpenAPI or schemas",
+   "Discusses runtime validation (e.g. zod) vs compile-time only",
+   "Explains risks of drift between client and server"
+  ]
+ },
+ {
+  "title": "Explain conditional types and infer",
+  "role": "typescript-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "Explain conditional types and the infer keyword. When do advanced types become a maintenance burden?",
+  "criteria": [
+   "Explains T extends U ? X : Y syntax",
+   "Shows an infer example (e.g. extracting return types)",
+   "Discusses readability and when to stop"
+  ]
+ },
+ {
+  "title": "How do you migrate a JavaScript codebase to TypeScript?",
+  "role": "typescript-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "Describe a strategy for migrating a large JavaScript codebase to TypeScript incrementally.",
+  "criteria": [
+   "Proposes incremental steps (allowJs, strict per-module)",
+   "Covers tooling and CI integration",
+   "Discusses team rollout and typing third-party code"
+  ]
+ },
+ {
+  "title": "Explain the TypeScript configuration for a strict project",
+  "role": "typescript-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Which TypeScript compiler options matter most for a strict, maintainable project and why?",
+  "criteria": [
+   "Covers strict, noUncheckedIndexedAccess, exactOptionalPropertyTypes or similar",
+   "Explains the trade-offs",
+   "Mentions build vs type-check separation"
+  ]
+ },
+ {
+  "title": "What is Redux and when would you use it?",
+  "role": "full-stack-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Explain the core ideas of Redux. When is Redux justified over simpler state management?",
+  "criteria": [
+   "Describes single store, actions, reducers",
+   "Explains when global state complexity warrants Redux",
+   "Mentions middleware and devtools benefits"
+  ]
+ },
+ {
+  "title": "Compare Redux and Zustand",
+  "role": "full-stack-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "Compare Redux (with modern practices) and Zustand. What are the trade-offs in boilerplate, performance, and tooling?",
+  "criteria": [
+   "Compares API surface and boilerplate",
+   "Discusses re-render/performance characteristics",
+   "Gives a reasoned recommendation"
+  ]
+ },
+ {
+  "title": "Explain JWT-based authentication end to end",
+  "role": "full-stack-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Explain how JWT-based authentication works end to end, including storage, refresh, and revocation concerns.",
+  "criteria": [
+   "Describes access/refresh token flow",
+   "Discusses storage options (httpOnly cookies vs localStorage) and XSS/CSRF risks",
+   "Addresses revocation and expiry strategy"
+  ]
+ },
+ {
+  "title": "How do you design a database schema for a blog application?",
+  "role": "full-stack-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Design a relational database schema for a blog with users, posts, comments, and tags. Explain your key relationships.",
+  "criteria": [
+   "Identifies entities and relationships (one-to-many, many-to-many)",
+   "Mentions keys and indexes",
+   "Discusses normalisation trade-offs"
+  ]
+ },
+ {
+  "title": "Explain microfrontend architecture",
+  "role": "frontend-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "What is microfrontend architecture? Discuss when it makes sense, how teams isolate concerns, and the main risks.",
+  "criteria": [
+   "Explains the core concept (independent deployable UIs)",
+   "Covers integration strategies (module federation, web components, routing)",
+   "Discusses risks: duplication, consistency, shared dependencies"
+  ]
+ },
+ {
+  "title": "How would you implement code splitting in a React app?",
+  "role": "react-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "How do you implement code splitting and lazy loading in a React application? What are the pitfalls?",
+  "criteria": [
+   "Covers React.lazy/Suspense and route-based splitting",
+   "Mentions bundle analysis to find split points",
+   "Discusses loading states and waterfall risks"
+  ]
+ },
+ {
+  "title": "Explain HTTP caching",
+  "role": "frontend-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Explain HTTP caching: cache-control, etags, and how browsers decide to reuse resources.",
+  "criteria": [
+   "Covers Cache-Control directives and freshness",
+   "Explains validators (ETag/Last-Modified)",
+   "Distinguishes browser, CDN, and proxy caching"
+  ]
+ },
+ {
+  "title": "How do you improve Core Web Vitals?",
+  "role": "frontend-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "What are Core Web Vitals and how have you improved LCP, INP, or CLS in a real project?",
+  "criteria": [
+   "Defines LCP, INP, CLS accurately",
+   "Gives concrete optimisations with measured impact",
+   "Mentions field vs lab measurement (RUM)"
+  ]
+ },
+ {
+  "title": "Describe a difficult technical decision you made",
+  "role": "javascript-developer",
+  "level": "intermediate",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Describe a difficult technical decision you had to make with incomplete information. How did you decide and what was the outcome?",
+  "criteria": [
+   "STAR structure present",
+   "Explains options considered and trade-offs",
+   "Describes measurable outcome and reflection"
+  ]
+ },
+ {
+  "title": "Tell me about a time you disagreed with a teammate",
+  "role": "javascript-developer",
+  "level": "junior",
+  "category": "behavioural",
+  "difficulty": "easy",
+  "question": "Tell me about a time you disagreed with a teammate about a technical approach. How did you resolve it?",
+  "criteria": [
+   "STAR structure present",
+   "Shows constructive conflict resolution",
+   "Focuses on outcome and learning, not blame"
+  ]
+ },
+ {
+  "title": "Describe a time you failed",
+  "role": "javascript-developer",
+  "level": "senior",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Describe a significant failure you experienced. What did you learn and how did it change your behaviour?",
+  "criteria": [
+   "Takes genuine ownership",
+   "Explains concrete lessons applied since",
+   "Avoids blaming others or fake humility"
+  ]
+ },
+ {
+  "title": "Tell me about a time you mentored someone",
+  "role": "javascript-developer",
+  "level": "senior",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Tell me about a time you mentored or upskilled a colleague. How did you approach it and what changed?",
+  "criteria": [
+   "STAR structure present",
+   "Describes specific mentoring actions",
+   "Shows observable impact on the person or team"
+  ]
+ },
+ {
+  "title": "Describe how you handle tight deadlines",
+  "role": "frontend-developer",
+  "level": "junior",
+  "category": "behavioural",
+  "difficulty": "easy",
+  "question": "Describe a time you had to deliver under a tight deadline. How did you prioritise and communicate?",
+  "criteria": [
+   "STAR structure present",
+   "Shows prioritisation and trade-off decisions",
+   "Mentions communication with stakeholders"
+  ]
+ },
+ {
+  "title": "Tell me about a time you took ownership beyond your role",
+  "role": "frontend-developer",
+  "level": "intermediate",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Tell me about a time you took ownership of a problem outside your defined role or responsibilities.",
+  "criteria": [
+   "Shows initiative with a concrete example",
+   "Describes actions taken without being asked",
+   "Explains the outcome and its value"
+  ]
+ },
+ {
+  "title": "Describe a time you dealt with an ambiguous requirement",
+  "role": "frontend-developer",
+  "level": "senior",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Describe a time you received a vague or ambiguous requirement. How did you clarify it and what did you deliver?",
+  "criteria": [
+   "Shows proactive clarification (stakeholders, prototypes)",
+   "Explains assumptions made and validated",
+   "Describes the delivered outcome"
+  ]
+ },
+ {
+  "title": "Tell me about a time you improved a process",
+  "role": "typescript-developer",
+  "level": "intermediate",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Tell me about a time you identified a broken or inefficient process and improved it.",
+  "criteria": [
+   "Identifies the problem with specifics",
+   "Describes the change and how you got buy-in",
+   "Shows measurable improvement"
+  ]
+ },
+ {
+  "title": "Describe a time you gave or received critical feedback",
+  "role": "typescript-developer",
+  "level": "senior",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Describe a time you gave difficult feedback to a peer, or received critical feedback yourself. How did it go?",
+  "criteria": [
+   "Shows empathy and specificity",
+   "Focuses on behaviour, not personality",
+   "Describes the result of the conversation"
+  ]
+ },
+ {
+  "title": "Tell me about a production incident you handled",
+  "role": "full-stack-developer",
+  "level": "senior",
+  "category": "behavioural",
+  "difficulty": "hard",
+  "question": "Tell me about a production incident or outage you were part of. What was your role and what happened afterwards?",
+  "criteria": [
+   "Describes the incident timeline clearly",
+   "Shows calm, structured response under pressure",
+   "Covers postmortem and preventive changes"
+  ]
+ },
+ {
+  "title": "How do you stay current with technology?",
+  "role": "full-stack-developer",
+  "level": "junior",
+  "category": "behavioural",
+  "difficulty": "easy",
+  "question": "How do you keep up with new technologies and best practices? Give an example of something you learned recently and applied.",
+  "criteria": [
+   "Describes concrete learning habits",
+   "Shows application, not just consumption",
+   "Gives a recent specific example"
+  ]
+ },
+ {
+  "title": "Describe a time you had to learn a new technology quickly",
+  "role": "nodejs-developer",
+  "level": "intermediate",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Describe a time you had to become productive with an unfamiliar technology quickly. How did you ramp up?",
+  "criteria": [
+   "Shows a structured learning approach",
+   "Balances speed with depth",
+   "Describes the outcome achieved"
+  ]
+ },
+ {
+  "title": "Explain how Node.js handles concurrency despite being single-threaded",
+  "role": "nodejs-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "Node.js is single-threaded but handles many concurrent connections. Explain how, and what the libuv thread pool does.",
+  "criteria": [
+   "Explains the event loop and non-blocking I/O",
+   "Describes the libuv thread pool role",
+   "Distinguishes CPU-bound vs I/O-bound work"
+  ]
+ },
+ {
+  "title": "How do you handle errors in Express middleware?",
+  "role": "nodejs-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "How do you structure error handling in an Express application? Explain middleware error flow and async error pitfalls.",
+  "criteria": [
+   "Describes error middleware signature and forwarding",
+   "Covers async error catching (wrappers or Express 5)",
+   "Shows consistent error response design"
+  ]
+ },
+ {
+  "title": "Explain the Node.js streams API",
+  "role": "nodejs-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "Explain Node.js streams: the four stream types, backpressure, and when you would use streams over buffering.",
+  "criteria": [
+   "Names readable, writable, duplex, transform",
+   "Explains backpressure handling",
+   "Gives a practical use case (large file processing)"
+  ]
+ },
+ {
+  "title": "How would you secure a Node.js API?",
+  "role": "nodejs-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "What measures would you take to secure a production Node.js API? Cover authentication, input validation, and infrastructure concerns.",
+  "criteria": [
+   "Covers authn/authz patterns (JWT, sessions, OAuth)",
+   "Mentions input validation, rate limiting, helmet/CORS",
+   "Addresses secrets management and dependency hygiene"
+  ]
+ },
+ {
+  "title": "Explain dependency injection and its benefits",
+  "role": "nodejs-developer",
+  "level": "intermediate",
+  "category": "technical",
+  "difficulty": "medium",
+  "question": "What is dependency injection? How does it improve testability, and how have you applied it in a Node.js project?",
+  "criteria": [
+   "Defines DI and its forms (constructor, module, container)",
+   "Explains testability benefits with an example",
+   "Discusses when DI adds unnecessary complexity"
+  ]
+ },
+ {
+  "title": "How do you test asynchronous code in Node.js?",
+  "role": "nodejs-developer",
+  "level": "junior",
+  "category": "technical",
+  "difficulty": "easy",
+  "question": "How do you test asynchronous code (promises, timers, events) in a Node.js application?",
+  "criteria": [
+   "Covers async/await in tests and promise assertions",
+   "Explains fake timers for time-dependent code",
+   "Mentions mocking external boundaries"
+  ]
+ },
+ {
+  "title": "Explain system design for a URL shortener",
+  "role": "full-stack-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "Design a URL shortening service. Cover the API, data model, ID generation, caching, and scale considerations.",
+  "criteria": [
+   "Defines API and data model clearly",
+   "Chooses an ID generation strategy with trade-offs",
+   "Addresses caching and horizontal scaling"
+  ]
+ },
+ {
+  "title": "How do you design for frontend scalability with microfrontends?",
+  "role": "frontend-developer",
+  "level": "senior",
+  "category": "technical",
+  "difficulty": "hard",
+  "question": "A large enterprise app has multiple independent teams. How would you design the frontend architecture, and would you use microfrontends?",
+  "criteria": [
+   "Proposes a coherent architecture with rationale",
+   "Weighs microfrontends against a monorepo/component library",
+   "Covers shared concerns: routing, state, design system, CI/CD"
+  ]
+ },
+ {
+  "title": "Tell me about a time you handled conflicting priorities",
+  "role": "react-developer",
+  "level": "junior",
+  "category": "behavioural",
+  "difficulty": "easy",
+  "question": "Tell me about a time you had to handle conflicting priorities on a frontend project. How did you decide what to work on first?",
+  "criteria": [
+   "STAR structure present",
+   "Shows a clear prioritisation method",
+   "Describes communication with stakeholders"
+  ]
+ },
+ {
+  "title": "Describe a time you improved code quality in a team",
+  "role": "react-developer",
+  "level": "intermediate",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Describe a time you improved code quality or developer experience for your team. How did you introduce the change?",
+  "criteria": [
+   "STAR structure present",
+   "Shows influence without authority",
+   "Describes measurable improvement"
+  ]
+ },
+ {
+  "title": "Tell me about a time you worked with a difficult stakeholder",
+  "role": "react-developer",
+  "level": "senior",
+  "category": "behavioural",
+  "difficulty": "hard",
+  "question": "Tell me about a time you worked with a difficult stakeholder on a product decision. How did you manage the relationship and the outcome?",
+  "criteria": [
+   "STAR structure present",
+   "Shows empathy and professionalism",
+   "Focuses on resolution, not blame"
+  ]
+ },
+ {
+  "title": "Tell me about a time you made a pragmatic trade-off",
+  "role": "frontend-developer",
+  "level": "junior",
+  "category": "behavioural",
+  "difficulty": "easy",
+  "question": "Describe a time you had to make a pragmatic trade-off between speed and quality. What did you choose and why?",
+  "criteria": [
+   "STAR structure present",
+   "Explains the trade-off reasoning",
+   "Describes the outcome and any follow-up"
+  ]
+ },
+ {
+  "title": "Describe a time you helped a teammate struggling with a task",
+  "role": "frontend-developer",
+  "level": "senior",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Describe a time you helped a teammate who was struggling. How did you approach it and what was the result?",
+  "criteria": [
+   "STAR structure present",
+   "Shows collaboration and patience",
+   "Describes the impact on the teammate or delivery"
+  ]
+ },
+ {
+  "title": "Tell me about a time you advocated for a user or accessibility need",
+  "role": "frontend-developer",
+  "level": "intermediate",
+  "category": "behavioural",
+  "difficulty": "medium",
+  "question": "Tell me about a time you advocated for users, accessibility, or UX when it was not initially prioritised. What happened?",
+  "criteria": [
+   "STAR structure present",
+   "Shows initiative and persuasion",
+   "Describes the concrete outcome"
+  ]
+ },
+ {
+  "title": "Describe a time you handled production pressure as a full stack developer",
+  "role": "full-stack-developer",
+  "level": "junior",
+  "category": "behavioural",
+  "difficulty": "easy",
+  "question": "Describe a time you had to fix or deliver something under production pressure. How did you stay effective?",
+  "criteria": [
+   "STAR structure present",
+   "Shows structured problem-solving",
+   "Describes the resolution and learning"
+  ]
+ },
+ {
+  "title": "Tell me about a time you balanced multiple team needs",
+  "role": "full-stack-developer",
+  "level": "senior",
+  "category": "behavioural",
+  "difficulty": "hard",
+  "question": "Tell me about a time you had to balance the needs of multiple teams or products with competing demands. How did you negotiate?",
+  "criteria": [
+   "STAR structure present",
+   "Shows negotiation and prioritisation skills",
+   "Describes measurable outcome"
+  ]
+ },
+ {
+  "title": "Describe a time you took initiative on a technical improvement",
+  "role": "nodejs-developer",
+  "level": "junior",
+  "category": "behavioural",
+  "difficulty": "easy",
+  "question": "Describe a time you took the initiative on a technical improvement without being asked. Why did you do it and what happened?",
+  "criteria": [
+   "STAR structure present",
+   "Shows ownership",
+   "Describes the outcome"
+  ]
+ },
+ {
+  "title": "Tell me about a time you had to influence without authority",
+  "role": "nodejs-developer",
+  "level": "senior",
+  "category": "behavioural",
+  "difficulty": "hard",
+  "question": "Tell me about a time you drove a technical change across a team without formal authority. How did you get buy-in?",
+  "criteria": [
+   "STAR structure present",
+   "Shows persuasion through evidence or relationships",
+   "Describes adoption and impact"
+  ]
+ }
+]
